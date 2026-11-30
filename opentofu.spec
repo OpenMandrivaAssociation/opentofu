@@ -1,7 +1,7 @@
 %undefine _debugsource_packages
 
 Name:		opentofu
-Version:	1.13.10
+Version:	1.13.11
 Release:	1
 Summary:	Tool for building, changing and versioning infrastructure
 License:	MPL-2.0
