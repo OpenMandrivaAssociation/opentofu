@@ -1,7 +1,7 @@
 %undefine _debugsource_packages
 
 Name:		opentofu
-Version:	1.13.11
+Version:	1.13.12
 Release:	1
 Summary:	Tool for building, changing and versioning infrastructure
 License:	MPL-2.0
@@ -12,7 +12,7 @@ Source1:	vendor.tar.xz
 # The UI hook test waits 3.1s for three 1s progress lines. That misses the
 # third line when the suite runs under atomic coverage on a busy builder.
 Patch0:		opentofu-1.13.10-hook-ui-timer.patch
-BuildRequires:	golang >= 1.27.4
+BuildRequires:	golang >= 1.27.5
 BuildRequires:	make
 
 %description
